@@ -1,5 +1,5 @@
-Prep Glass
+[Prep Glass](https://github.com/emgrev/Bartender_Model/wiki/Prep-Glass)
 
-Pour Beer
+[Pour Beer](https://github.com/emgrev/Bartender_Model/wiki/Pour-Beer)
 
-Mix Drink 
+[Mix Drink](https://github.com/emgrev/Bartender_Model/wiki/Mix-Drink) 
