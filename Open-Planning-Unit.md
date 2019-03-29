@@ -1,0 +1,1 @@
+This would consist of unit tasks involved in opening the bar. We acknowledge it's existence, however we have not researched it in depth. 
