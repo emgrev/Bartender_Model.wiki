@@ -1,3 +1,3 @@
-clean glass
+[Clean Glass](https://github.com/emgrev/Bartender_Model/wiki/Clean-Glass)
 
-dry glass
+[Dry Glass](https://github.com/emgrev/Bartender_Model/wiki/Dry-Glass)
