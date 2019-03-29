@@ -1,3 +1,3 @@
-Get food
+[Get Food](https://github.com/emgrev/Bartender_Model/wiki/Get-Food)
 
-Check order
+[Check Order](https://github.com/emgrev/Bartender_Model/wiki/Check-Order)
