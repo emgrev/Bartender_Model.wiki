@@ -7,15 +7,15 @@ Welcome to the Bartender_Model wiki!
 
 [PU3](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-3)
 
-PU4
+[PU4](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-4)
 
-PU5
+[PU5](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-5)
 
-PU6
+[PU6](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-6)
 
-PU7
+[PU7](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-7)
 
-PU8
+[PU8](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-8)
 
 OPEN PU
 
