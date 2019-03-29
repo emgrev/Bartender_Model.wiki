@@ -17,6 +17,6 @@ Welcome to the Bartender_Model wiki!
 
 [PU8](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-8)
 
-OPEN PU
+[OPEN PU](https://github.com/emgrev/Bartender_Model/wiki/Open-Planning-Unit)
 
-CLOSE PU
+[CLOSE PU](https://github.com/emgrev/Bartender_Model/wiki/Close-Planning-Unit)
