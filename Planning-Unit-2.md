@@ -4,4 +4,4 @@
 
 [Light Candles](https://github.com/emgrev/Bartender_Model/wiki/Light-Candles)
 
-[Dish Bins](https://github.com/emgrev/Bartender_Model/wiki/Dish Bins)
+[Dish Bins](https://github.com/emgrev/Bartender_Model/wiki/Dish-Bins)
