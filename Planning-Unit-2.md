@@ -1,7 +1,7 @@
-Bring cutlery
+[Bring Cutlery](https://github.com/emgrev/Bartender_Model/wiki/Bring-Cutlery)
 
-clean menus
+[Clean Menus](https://github.com/emgrev/Bartender_Model/wiki/Clean-Menus)
 
-light candles
+[Light Candles](https://github.com/emgrev/Bartender_Model/wiki/Light-Candles)
 
-dish bins
+[Dish Bins](https://github.com/emgrev/Bartender_Model/wiki/Dish Bins)
