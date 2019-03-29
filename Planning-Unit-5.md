@@ -1,5 +1,5 @@
-Take Payment
+[Take Payment](https://github.com/emgrev/Bartender_Model/wiki/Take-Payment)
 
-Print Bill
+[Print Bill](https://github.com/emgrev/Bartender_Model/wiki/Print-Bill)
 
-Chat
+[Chat](https://github.com/emgrev/Bartender_Model/wiki/Chat)
