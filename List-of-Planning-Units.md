@@ -1,7 +1,7 @@
 Welcome to the Bartender_Model wiki!
 
 
-PU1
+[PU1](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-1)
 
 PU2
 
