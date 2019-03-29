@@ -1,7 +1,7 @@
-Restock dry goods
+[Restock Dry Goods](https://github.com/emgrev/Bartender_Model/wiki/Restock-Dry-Goods)
 
-Restock fruit
+[Restock Fruit](https://github.com/emgrev/Bartender_Model/wiki/Restock-Fruit)
 
-Restock bar fridge
+[Restock Bar Fridge](https://github.com/emgrev/Bartender_Model/wiki/Restock-Bar-Fridge)
 
-Get ice
+[Get Ice](https://github.com/emgrev/Bartender_Model/wiki/Get-Ice)
