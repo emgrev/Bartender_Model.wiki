@@ -1,3 +1,3 @@
-If time
-Then engage customer
-Keep conversation friendly and Light
+* If time
+* Then engage customer
+* Keep conversation friendly and Light
