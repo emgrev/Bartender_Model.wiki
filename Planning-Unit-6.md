@@ -1,7 +1,7 @@
-Take orders
+[Take Order](https://github.com/emgrev/Bartender_Model/wiki/Take-Order)
 
-ID guest
+[ID Guest](https://github.com/emgrev/Bartender_Model/wiki/ID-Guest)
 
-Describe item
+[Describe Item](https://github.com/emgrev/Bartender_Model/wiki/Describe-Item)
 
-Chat
+[Chat](https://github.com/emgrev/Bartender_Model/wiki/Chat)
