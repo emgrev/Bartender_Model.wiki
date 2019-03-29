@@ -1,4 +1,4 @@
-Welcome to the Bartender_Model wiki!
+
 
 
 * [PU1](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-1)
