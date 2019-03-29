@@ -3,4 +3,4 @@
 * [Mix Drink](https://github.com/emgrev/Bartender_Model/wiki/Mix-Drink) 
 
 
-[Return to List of Planning Unit ](https://github.com/emgrev/Bartender_Model/wiki/List-of-Planning-Units)
+[Return to List of Planning Units ](https://github.com/emgrev/Bartender_Model/wiki/List-of-Planning-Units)
