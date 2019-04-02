@@ -2,6 +2,6 @@
 * Take dirty pile, disinfectant, cloth
 * clean Menus
 
-[Return to Planning Unit 2](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-2)
+[Return to Cleaning PU](https://github.com/emgrev/Bartender_Model/wiki/Cleaning-Planning-Unit)
 
 [Return to List of Planning Units ](https://github.com/emgrev/Bartender_Model/wiki/List-of-Planning-Units)
