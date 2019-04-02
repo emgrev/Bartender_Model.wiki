@@ -8,6 +8,6 @@
 * [Paying PU](https://github.com/emgrev/Bartender_Model/wiki/Paying-Planning-Unit)
 * [Ordering PU](https://github.com/emgrev/Bartender_Model/wiki/Ordering-Planning-Unit)
 * [Food PU](https://github.com/emgrev/Bartender_Model/wiki/Food-Planning-Unit)
-* [PU8](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-8)
+* [Spill PU](https://github.com/emgrev/Bartender_Model/wiki/Spill-Planning-Unit)
 * [OPEN PU](https://github.com/emgrev/Bartender_Model/wiki/Open-Planning-Unit)
 * [CLOSE PU](https://github.com/emgrev/Bartender_Model/wiki/Close-Planning-Unit)
