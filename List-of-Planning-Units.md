@@ -1,7 +1,7 @@
 
 
 
-* [PU1](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-1)
+* [Drinks PU](https://github.com/emgrev/Bartender_Model/wiki/Drinks-Planning-Unit)
 * [PU2](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-2)
 * [PU3](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-3)
 * [PU4](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-4)
