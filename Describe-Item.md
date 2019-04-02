@@ -2,6 +2,6 @@
 * Then Describe the dish 
 * Highlight key features of the dish 
 
-[Return to Planning Unit 6](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-6)
+[Return to Ordering PU](https://github.com/emgrev/Bartender_Model/wiki/Ordering-Planning-Unit)
 
 [Return to List of Planning Units ](https://github.com/emgrev/Bartender_Model/wiki/List-of-Planning-Units)
