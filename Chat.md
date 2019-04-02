@@ -2,7 +2,7 @@
 * Then engage customer
 * Keep conversation friendly and Light
 
-[Return to Paying Planning Unit](https://github.com/emgrev/Bartender_Model/wiki/Paying-Planning-Unit)
+[Return to Paying PU](https://github.com/emgrev/Bartender_Model/wiki/Paying-Planning-Unit)
 
 [Return to Ordering PU](https://github.com/emgrev/Bartender_Model/wiki/Ordering-Planning-Unit)
 
