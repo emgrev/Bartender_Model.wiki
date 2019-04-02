@@ -5,7 +5,7 @@
 * [PU2](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-2)
 * [Bar Dishes PU](https://github.com/emgrev/Bartender_Model/wiki/Bar-Dishes-Planning-Unit)
 * [Reloading Bar PU](https://github.com/emgrev/Bartender_Model/wiki/Reloading-Bar-Planning-Unit)
-* [PU5](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-5)
+* [Paying PU](https://github.com/emgrev/Bartender_Model/wiki/Paying-Planning-Unit)
 * [PU6](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-6)
 * [PU7](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-7)
 * [PU8](https://github.com/emgrev/Bartender_Model/wiki/Planning-Unit-8)
